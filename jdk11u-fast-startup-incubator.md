@@ -17,5 +17,5 @@ We have drafted the first feasible milestone. Please feel free to add milestones
   - Based on pre-initialisation safety analysis, generate safe class list for VM side.
 + AOT
   - Leveraging class pre-initialization to: 
-  <li>- optimize static calls</li>
-  &nbsp;&nbsp- remove redundant class initialization check
+      - optimize static calls  
+      - remove redundant class initialization check
