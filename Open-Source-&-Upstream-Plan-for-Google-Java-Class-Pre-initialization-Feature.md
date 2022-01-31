@@ -47,7 +47,7 @@ Following are the outlines of the milestones (additional future work may not be 
   b. Static analyzer for safeguarding
 
 ### Notes
-Google's open source work has started in 2021, see [jdk11u-fast-startup-incubator](https://github.com/adoptium/jdk11u-fast-startup-incubator/pulls?q=is%3Apr+is%3Aclosed). The current plan is to open source all class-initialization related Google patches by early 2022. Alibaba has been working with the Graal community (e.g. [https://github.com/oracle/graal/issues/3418](https://github.com/oracle/graal/issues/3418)) on the static analyzer part. Alibaba, please provide more detailed plan and timeline for making the static analyzer as a stable tool. 
+Google's open source work has started in 2021, see [jdk11u-fast-startup-incubator](https://github.com/adoptium/jdk11u-fast-startup-incubator/pulls?q=is%3Apr+is%3Aclosed). The current plan is to open source all class-initialization related Google patches by early 2022. Alibaba has been working with the Graal community (e.g. [https://github.com/oracle/graal/issues/3418](https://github.com/oracle/graal/issues/3418)) on the static analyzer part. (Alibaba, please provide detailed plan and timeline for making the static analyzer as a stable tool. Please add links to any design docs that are available.)
 
 ### Estimates
 * Complete open sourcing Google’s feature around Jan 2022.
