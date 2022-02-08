@@ -51,7 +51,9 @@ Google's open source work has started in 2021, see [jdk11u-fast-startup-incubato
 
 ### Estimates
 * Complete open sourcing Google’s feature around Jan 2022.
-* Static analyzer available - (Alibaba please add estimate)
+* Static analyzer available
+  - Open source Graal based static analysis capabilities(PointsTo Analysis) - by the end of February
+  - On top of this, add the ability to do pre-initialization analysis - be ready in May
 * Resolve any issues in pre-init core mechanism discovered by broad usages - by mid 2022(?) 
 
 ## Phase II: Upstream as an OpenJDK JEP proposal
