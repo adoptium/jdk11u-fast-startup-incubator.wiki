@@ -40,7 +40,7 @@ After public discussions in OpenJDK discuss@openjdk.java.net mailing list and Ec
 
 Following are the outlines of the milestones (additional future work may not be included in the current outline):
 
-## Phase I
+## Phase I: Development
 1. Open sourcing Google feature via Eclipse Adoptium Incubator project
 2. Public collaborations on:                                         
   a. Enhancement & bug fixes of the existing clas pre-init core mechanism                                                    
