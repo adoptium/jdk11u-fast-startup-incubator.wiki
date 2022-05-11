@@ -41,12 +41,13 @@ After public discussions in OpenJDK discuss@openjdk.java.net mailing list and Ec
 Following are the outlines of the milestones (additional future work may not be included in the current outline):
 
 ## Phase I: Development
-0. Backport necessary patches form newer JDK
-1. Open sourcing Google feature via Eclipse Adoptium Incubator project
-  a. CDS Parallel Dumping
-2. Public collaborations on:                                         
-  a. Enhancement & bug fixes of the existing clas pre-init core mechanism                                                    
-  b. Static analyzer for safeguarding
+1. Backport necessary patches form newer JDK
+2. Open sourcing Google feature via Eclipse Adoptium Incubator project
+ - CDS Parallel Dumping
+ - Set state to 'linked' after an archived class is restored at runtime.
+3. Public collaborations on:                                         
+ - Enhancement & bug fixes of the existing clas pre-init core mechanism                                                    
+ - Static analyzer for safeguarding
 
 ### Notes
 Google's open source work has started in 2021, see [jdk11u-fast-startup-incubator](https://github.com/adoptium/jdk11u-fast-startup-incubator/pulls?q=is%3Apr+is%3Aclosed). The current plan is to open source all class-initialization related Google patches by early 2022. Alibaba has been working with the Graal community (e.g. [https://github.com/oracle/graal/issues/3418](https://github.com/oracle/graal/issues/3418)) on the static analyzer part. (Alibaba, please provide detailed plan and timeline for making the static analyzer as a stable tool. Please add links to any design docs that are available.)
