@@ -41,7 +41,9 @@ After public discussions in OpenJDK discuss@openjdk.java.net mailing list and Ec
 Following are the outlines of the milestones (additional future work may not be included in the current outline):
 
 ## Phase I: Development
+0. Backport necessary patches form newer JDK
 1. Open sourcing Google feature via Eclipse Adoptium Incubator project
+  a. CDS Parallel Dumping
 2. Public collaborations on:                                         
   a. Enhancement & bug fixes of the existing clas pre-init core mechanism                                                    
   b. Static analyzer for safeguarding
