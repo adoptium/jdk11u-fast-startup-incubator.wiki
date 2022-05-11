@@ -41,7 +41,7 @@ After public discussions in OpenJDK discuss@openjdk.java.net mailing list and Ec
 Following are the outlines of the milestones (additional future work may not be included in the current outline):
 
 ## Phase I: Development
-1. Backport necessary patches form newer JDK
+1. Backport necessary patches from newer JDK version
 2. Open sourcing Google feature via Eclipse Adoptium Incubator project
  - CDS Parallel Dumping
  - Set state to 'linked' after an archived class is restored at runtime.
